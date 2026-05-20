@@ -7,7 +7,7 @@
 
 		<classes>
 
-			<class name="API_Testing.CreateNewProduct"> </class>
+			<class name="UserCRUD.UserCrud_APITesting"> </class>
 
 		</classes>
 	</test> <!--
